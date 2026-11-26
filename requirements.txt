@@ -1,0 +1,6 @@
+# Versões com que a 1.3 foi testada. Os módulos originais (legacy/) estão
+# compilados para Python 3.12 — a aplicação tem de correr em Python 3.12.
+PySide6==6.11.3
+SQLAlchemy==2.1.8
+reportlab==5.1.0
+pillow>=11

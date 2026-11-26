@@ -1,0 +1,9 @@
+.venv/
+.experiencia/
+build/
+dist/
+build.log
+__pycache__/
+.pytest_cache/
+# cópia de dados reais usada pelos testes — não partilhar
+tests/dados_exemplo.sqlite3
